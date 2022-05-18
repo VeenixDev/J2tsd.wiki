@@ -1,4 +1,4 @@
-[Home](https://github.com/VeenixDev/J2tsd/wiki)
+[Home](Home)
 ---
 Settings
-  - [Emitter](https://github.com/VeenixDev/J2tsd/wiki/settings/Emitter);
+  - [Emitter](settings/Emitter);
