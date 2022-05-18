@@ -1,4 +1,4 @@
 [Home](Home)
 ---
 Settings
-  - [Emitter](settings/Emitter);
+  - [Emitter](Emitter)
